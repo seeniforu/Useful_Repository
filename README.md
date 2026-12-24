@@ -229,6 +229,7 @@ Very few only I mentioned here there are many more, Just explore Youtube.
 * [Upward AI](https://www.upword.ai/) - Upword is a powerful AI-powered summarization tool that helps you learn 10x faster by capturing key ideas.
 * [No code app builder](https://www.zorp.one/) - Powerful business app builder for everyone, no code, Free available.
 * [Debate on topics](https://www.kialo.com/) - know both sides of a concept.
+* [Health Vietnam](https://healthvietnam.com/) - 60 free browser-private clinical & wellness calculators, 52 evidence-based health quizzes across 28 specialties, 15 languages, and zero-auth MCP/agent skills (educational reference, Zero-PHI).
 
 
 ### Websites For Free PNG Images and Videos
